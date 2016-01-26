@@ -2,7 +2,7 @@
 
 * Получить список всех личностей
 
-**GET api-persons/**
+**GET api-persons/v1/**
 
 Ответ:
 
@@ -19,7 +19,7 @@
 
 * Получить личность
 
-**GET api-persons/{id}**
+**GET api-persons/v1/{id}**
 
 Ответ:
 
@@ -34,7 +34,7 @@
 
 * Получить список сайтов
 
-**GET api-sites/**
+**GET api-sites/v1/**
 
 Ответ:
 
@@ -51,7 +51,7 @@
 
 * Получить сайт
 
-**GET api-sites/{id}**
+**GET api-sites/v1/{id}**
 
 Ответ:
 
@@ -67,7 +67,7 @@
 
 * Получить общую статистику с указанного сайта
 
-**GET api-stats/{siteId}**
+**GET api-stats/v1/{siteId}**
 
 Ответ:
 
@@ -83,9 +83,9 @@
     ]
 * Получить статистику за указанный период
 
-GET api-sites/{siteid}?start={date1}&end={date1}&personId={id}
+GET api-sites/v1/{siteid}?start={date1}&end={date1}&personId={id}
 
-    api-sites/1?start=2016-01-21&end=2016-01-25&personId=1
+    api-sites/v1/1?start=2016-01-21&end=2016-01-25&personId=1
 
 Ответ:
 
